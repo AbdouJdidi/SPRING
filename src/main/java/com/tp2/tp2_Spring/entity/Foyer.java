@@ -27,4 +27,28 @@ public class Foyer {
     @OneToMany(mappedBy = "foyer")
     private List<Bloc> blocs;
 
+    public Long getIdFoyer() {
+        return idFoyer;
+    }
+
+    public void setIdFoyer(Long idFoyer) {
+        this.idFoyer = idFoyer;
+    }
+
+    public String getNomFoyer() {
+        return nomFoyer;
+    }
+
+    public void setNomFoyer(String nomFoyer) {
+        this.nomFoyer = nomFoyer;
+    }
+
+    public Long getCapaciteFoyer() {
+        return capaciteFoyer;
+    }
+
+    public void setCapaciteFoyer(Long capaciteFoyer) {
+        this.capaciteFoyer = capaciteFoyer;
+    }
+
 }
